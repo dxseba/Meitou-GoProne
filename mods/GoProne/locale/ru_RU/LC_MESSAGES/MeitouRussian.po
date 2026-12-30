@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Toggle prone"
+msgstr "Лечь или встать"
+
+msgid "Prone"
+msgstr "Лёжа"
+
+msgid "Toggle prone for selected characters"
+msgstr "Toggle склонен к избранным персонажам"

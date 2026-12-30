@@ -13,6 +13,7 @@ public sealed class GoProneMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSystem("prone", _ => new ProneSystem(context.Enqueue), SystemAnchor.End);
         var action = context.AddKeyAction("toggle", "Toggle prone", Pressed);
         action.After = Game.Host.Input.InputAction.ToggleSneak;
